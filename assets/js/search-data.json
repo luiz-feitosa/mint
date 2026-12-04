@@ -1,0 +1,72 @@
+{"0": {
+    "doc": "Technische Informatik",
+    "title": "Technische Informatik",
+    "content": "Skripts und Übungen zur Technischen Informatik. ",
+    "url": "/mint/informatik/technische-informatik/",
+    
+    "relUrl": "/informatik/technische-informatik/"
+  },"1": {
+    "doc": "Theoretische Informatik",
+    "title": "Theoretische Informatik",
+    "content": "Skripts und Übungen zur Theoretischen Informatik. ",
+    "url": "/mint/informatik/theoretische-informatik/",
+    
+    "relUrl": "/informatik/theoretische-informatik/"
+  },"2": {
+    "doc": "Praktische Informatik",
+    "title": "Praktische Informatik",
+    "content": "Skripts und Übungen zur Praktischen Informatik. ",
+    "url": "/mint/informatik/praktische-informatik/",
+    
+    "relUrl": "/informatik/praktische-informatik/"
+  },"3": {
+    "doc": "Angewandte Informatik",
+    "title": "Angewandte Informatik",
+    "content": "Skripts und Übungen zur Angewandten Informatik. ",
+    "url": "/mint/informatik/angewandte-informatik/",
+    
+    "relUrl": "/informatik/angewandte-informatik/"
+  },"4": {
+    "doc": "Informatik",
+    "title": "Informatik",
+    "content": "Skripts und Übungen zur Informatik. ",
+    "url": "/mint/informatik/",
+    
+    "relUrl": "/informatik/"
+  },"5": {
+    "doc": "Mathematik",
+    "title": "Mathematik",
+    "content": "Skripts und Übungen zur Mathematik. ",
+    "url": "/mint/mathematik/",
+    
+    "relUrl": "/mathematik/"
+  },"6": {
+    "doc": "Naturwissenschaften",
+    "title": "Naturwissenschaften",
+    "content": "Skripts und Übungen zu den Naturwissenschaften. ",
+    "url": "/mint/naturwissenschaften/",
+    
+    "relUrl": "/naturwissenschaften/"
+  },"7": {
+    "doc": "Technik",
+    "title": "Technik",
+    "content": "Skripts und Übungen zur Technik. ",
+    "url": "/mint/technik/",
+    
+    "relUrl": "/technik/"
+  },"8": {
+    "doc": "Start",
+    "title": "MINT",
+    "content": "Willkommen! Wenn du das siehst, funktioniert die Pipeline. Formel: $E = mc^2$ . def hello(): print(\"Hello World!\") . ",
+    "url": "/mint/#mint",
+    
+    "relUrl": "/#mint"
+  },"9": {
+    "doc": "Start",
+    "title": "Start",
+    "content": " ",
+    "url": "/mint/",
+    
+    "relUrl": "/"
+  }
+}
