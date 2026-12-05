@@ -1,0 +1,142 @@
+{"0": {
+    "doc": "Naturwissenschaften",
+    "title": "Naturwissenschaften",
+    "content": "Skripts und Übungen zu den Naturwissenschaften. ",
+    "url": "/mint/naturwissenschaften/",
+    
+    "relUrl": "/naturwissenschaften/"
+  },"1": {
+    "doc": "Statistik",
+    "title": "Statistik",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/statistik/",
+    
+    "relUrl": "/mathematik/stochastik/statistik/"
+  },"2": {
+    "doc": "Wahrscheinlichkeitstheorie",
+    "title": "Wahrscheinlichkeitstheorie",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/"
+  },"3": {
+    "doc": "Stochastik",
+    "title": "Stochastik",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/",
+    
+    "relUrl": "/mathematik/stochastik/"
+  },"4": {
+    "doc": "Algebraische Strukturen",
+    "title": "Algebraische Strukturen",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/"
+  },"5": {
+    "doc": "Lineare Algebra",
+    "title": "Lineare Algebra",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/lineare-algebra/",
+    
+    "relUrl": "/mathematik/algebra/lineare-algebra/"
+  },"6": {
+    "doc": "Algebra",
+    "title": "Algebra",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/",
+    
+    "relUrl": "/mathematik/algebra/"
+  },"7": {
+    "doc": "Analysis",
+    "title": "Analysis",
+    "content": " ",
+    "url": "/mint/mathematik/analysis/",
+    
+    "relUrl": "/mathematik/analysis/"
+  },"8": {
+    "doc": "Grundlagen der Mathematik",
+    "title": "Grundlagen der Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/"
+  },"9": {
+    "doc": "Diskrete Mathematik",
+    "title": "Diskrete Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/"
+  },"10": {
+    "doc": "Numerische Mathematik",
+    "title": "Numerische Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/numerische-mathematik/",
+    
+    "relUrl": "/mathematik/numerische-mathematik/"
+  },"11": {
+    "doc": "Mathematik",
+    "title": "Mathematik",
+    "content": "Skripts und Übungen zur Mathematik. ",
+    "url": "/mint/mathematik/",
+    
+    "relUrl": "/mathematik/"
+  },"12": {
+    "doc": "Praktische Informatik",
+    "title": "Praktische Informatik",
+    "content": "Skripts und Übungen zur Praktischen Informatik. ",
+    "url": "/mint/informatik/praktische-informatik/",
+    
+    "relUrl": "/informatik/praktische-informatik/"
+  },"13": {
+    "doc": "Technische Informatik",
+    "title": "Technische Informatik",
+    "content": "Skripts und Übungen zur Technischen Informatik. ",
+    "url": "/mint/informatik/technische-informatik/",
+    
+    "relUrl": "/informatik/technische-informatik/"
+  },"14": {
+    "doc": "Theoretische Informatik",
+    "title": "Theoretische Informatik",
+    "content": "Skripts und Übungen zur Theoretischen Informatik. ",
+    "url": "/mint/informatik/theoretische-informatik/",
+    
+    "relUrl": "/informatik/theoretische-informatik/"
+  },"15": {
+    "doc": "Angewandte Informatik",
+    "title": "Angewandte Informatik",
+    "content": "Skripts und Übungen zur Angewandten Informatik. ",
+    "url": "/mint/informatik/angewandte-informatik/",
+    
+    "relUrl": "/informatik/angewandte-informatik/"
+  },"16": {
+    "doc": "Informatik",
+    "title": "Informatik",
+    "content": "Skripts und Übungen zur Informatik. ",
+    "url": "/mint/informatik/",
+    
+    "relUrl": "/informatik/"
+  },"17": {
+    "doc": "Technik",
+    "title": "Technik",
+    "content": "Skripts und Übungen zur Technik. ",
+    "url": "/mint/technik/",
+    
+    "relUrl": "/technik/"
+  },"18": {
+    "doc": "Start",
+    "title": "MINT",
+    "content": "Willkommen! Wenn du das siehst, funktioniert die Pipeline. Formel: $E = mc^2$ . def hello(): print(\"Hello World!\") . ",
+    "url": "/mint/#mint",
+    
+    "relUrl": "/#mint"
+  },"19": {
+    "doc": "Start",
+    "title": "Start",
+    "content": " ",
+    "url": "/mint/",
+    
+    "relUrl": "/"
+  }
+}
