@@ -1,0 +1,254 @@
+{"0": {
+    "doc": "Übungen: Summenformeln",
+    "title": "Übungen: Summenformeln",
+    "content": "Beweise die folgenden Gleichungen durch vollständige Induktion. Aufgabe 1 . \\[\\sum_{k=1}^n k = \\frac{n(n+1)}{2}\\] Aufgabe 2 . \\[\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}\\] ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/1-summenformeln.html",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/1-summenformeln.html"
+  },"1": {
+    "doc": "Übungen: Produktformeln",
+    "title": "Übungen: Produktformeln",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/2-produktformeln.html",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/2-produktformeln.html"
+  },"2": {
+    "doc": "Flüsse in Netzen",
+    "title": "Flüsse in Netzen",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/graphentheorie/fluesse-in-netzen.html",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/graphentheorie/fluesse-in-netzen.html"
+  },"3": {
+    "doc": "Naturwissenschaften",
+    "title": "Naturwissenschaften",
+    "content": "Skripts und Übungen zu den Naturwissenschaften. ",
+    "url": "/mint/naturwissenschaften/",
+    
+    "relUrl": "/naturwissenschaften/"
+  },"4": {
+    "doc": "Statistik",
+    "title": "Statistik",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/statistik/",
+    
+    "relUrl": "/mathematik/stochastik/statistik/"
+  },"5": {
+    "doc": "Markov-Prozesse",
+    "title": "Markov-Prozesse",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/"
+  },"6": {
+    "doc": "Stochastische Prozesse",
+    "title": "Stochastische Prozesse",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/"
+  },"7": {
+    "doc": "Wahrscheinlichkeitstheorie",
+    "title": "Wahrscheinlichkeitstheorie",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/"
+  },"8": {
+    "doc": "Stochastik",
+    "title": "Stochastik",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/",
+    
+    "relUrl": "/mathematik/stochastik/"
+  },"9": {
+    "doc": "Algebraische Strukturen",
+    "title": "Algebraische Strukturen",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/"
+  },"10": {
+    "doc": "Lineare Algebra",
+    "title": "Lineare Algebra",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/lineare-algebra/",
+    
+    "relUrl": "/mathematik/algebra/lineare-algebra/"
+  },"11": {
+    "doc": "Algebra",
+    "title": "Algebra",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/",
+    
+    "relUrl": "/mathematik/algebra/"
+  },"12": {
+    "doc": "Analysis",
+    "title": "Analysis",
+    "content": " ",
+    "url": "/mint/mathematik/analysis/",
+    
+    "relUrl": "/mathematik/analysis/"
+  },"13": {
+    "doc": "Lineare Optimierung",
+    "title": "Lineare Optimierung",
+    "content": " ",
+    "url": "/mint/mathematik/optimierung/lineare-optimierung/",
+    
+    "relUrl": "/mathematik/optimierung/lineare-optimierung/"
+  },"14": {
+    "doc": "Optimierung",
+    "title": "Optimierung",
+    "content": " ",
+    "url": "/mint/mathematik/optimierung/",
+    
+    "relUrl": "/mathematik/optimierung/"
+  },"15": {
+    "doc": "Abbildungen",
+    "title": "Abbildungen",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/abbildungen/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/abbildungen/"
+  },"16": {
+    "doc": "Mengenlehre",
+    "title": "Mengenlehre",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/mengenlehre/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/mengenlehre/"
+  },"17": {
+    "doc": "Vollständige Induktion",
+    "title": "Vollständige Induktion",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/"
+  },"18": {
+    "doc": "Beweismethoden",
+    "title": "Beweismethoden",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/"
+  },"19": {
+    "doc": "Relationen",
+    "title": "Relationen",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/relationen/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/relationen/"
+  },"20": {
+    "doc": "Mathematische Logik",
+    "title": "Mathematische Logik",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/mathematische-logik/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/mathematische-logik/"
+  },"21": {
+    "doc": "Grundlagen der Mathematik",
+    "title": "Grundlagen der Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/"
+  },"22": {
+    "doc": "Graphentheorie",
+    "title": "Graphentheorie",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/graphentheorie/",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/graphentheorie/"
+  },"23": {
+    "doc": "Diskrete Mathematik",
+    "title": "Diskrete Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/"
+  },"24": {
+    "doc": "Numerische Integration",
+    "title": "Numerische Integration",
+    "content": " ",
+    "url": "/mint/mathematik/numerische-mathematik/numerische-integration/",
+    
+    "relUrl": "/mathematik/numerische-mathematik/numerische-integration/"
+  },"25": {
+    "doc": "Numerische Mathematik",
+    "title": "Numerische Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/numerische-mathematik/",
+    
+    "relUrl": "/mathematik/numerische-mathematik/"
+  },"26": {
+    "doc": "Mathematik",
+    "title": "Mathematik",
+    "content": "Skripts und Übungen zur Mathematik. ",
+    "url": "/mint/mathematik/",
+    
+    "relUrl": "/mathematik/"
+  },"27": {
+    "doc": "Praktische Informatik",
+    "title": "Praktische Informatik",
+    "content": "Skripts und Übungen zur Praktischen Informatik. ",
+    "url": "/mint/informatik/praktische-informatik/",
+    
+    "relUrl": "/informatik/praktische-informatik/"
+  },"28": {
+    "doc": "Technische Informatik",
+    "title": "Technische Informatik",
+    "content": "Skripts und Übungen zur Technischen Informatik. ",
+    "url": "/mint/informatik/technische-informatik/",
+    
+    "relUrl": "/informatik/technische-informatik/"
+  },"29": {
+    "doc": "Theoretische Informatik",
+    "title": "Theoretische Informatik",
+    "content": "Skripts und Übungen zur Theoretischen Informatik. ",
+    "url": "/mint/informatik/theoretische-informatik/",
+    
+    "relUrl": "/informatik/theoretische-informatik/"
+  },"30": {
+    "doc": "Angewandte Informatik",
+    "title": "Angewandte Informatik",
+    "content": "Skripts und Übungen zur Angewandten Informatik. ",
+    "url": "/mint/informatik/angewandte-informatik/",
+    
+    "relUrl": "/informatik/angewandte-informatik/"
+  },"31": {
+    "doc": "Informatik",
+    "title": "Informatik",
+    "content": "Skripts und Übungen zur Informatik. ",
+    "url": "/mint/informatik/",
+    
+    "relUrl": "/informatik/"
+  },"32": {
+    "doc": "Technik",
+    "title": "Technik",
+    "content": "Skripts und Übungen zur Technik. ",
+    "url": "/mint/technik/",
+    
+    "relUrl": "/technik/"
+  },"33": {
+    "doc": "Start",
+    "title": "MINT",
+    "content": "Willkommen! Wenn du das siehst, funktioniert die Pipeline. Formel: $E = mc^2$ . def hello(): print(\"Hello World!\") . ",
+    "url": "/mint/#mint",
+    
+    "relUrl": "/#mint"
+  },"34": {
+    "doc": "Start",
+    "title": "Start",
+    "content": " ",
+    "url": "/mint/",
+    
+    "relUrl": "/"
+  },"35": {
+    "doc": "Markov-Ketten",
+    "title": "Markov-Ketten",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/markov-ketten.html",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/markov-ketten.html"
+  }
+}
