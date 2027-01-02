@@ -1,0 +1,331 @@
+{"0": {
+    "doc": "Übungen: Binomialkoeffizienten",
+    "title": "Übungen: Binomialkoeffizienten",
+    "content": "Beweisen Sie die folgenden Identitäten für alle $n \\in \\mathbb{N} \\cup {0}$ mit der Definition . \\[\\binom{n}{k} = \\frac{n!}{k! \\cdot (n-k)!} \\qquad (0 \\le k \\le n)\\] und der Konvention $0!=1$. Aufgabe 1 . \\[\\binom{n}{0}=1\\] Lösung anzeigen \\[\\begin{aligned} \\binom{n}{0} &amp;= \\frac{n!}{0! \\cdot (n-0)!} \\\\ &amp;= \\frac{n!}{1 \\cdot n!} \\\\ &amp;= \\frac{n!}{n!} \\\\ &amp;= 1 \\end{aligned}\\] Aufgabe 2 . \\[\\binom{n}{n}=1\\] Lösung anzeigen \\[\\begin{aligned} \\binom{n}{n} &amp;= \\frac{n!}{n! \\cdot (n-n)!} \\\\ &amp;= \\frac{n!}{n! \\cdot 0!} \\\\ &amp;= \\frac{n!}{n! \\cdot 1} \\\\ &amp;= \\frac{n!}{n!} \\\\ &amp;= 1 \\end{aligned}\\] Aufgabe 3 . \\[\\binom{n}{1}=n\\] Lösung anzeigen \\[\\begin{aligned} \\binom{n}{1} &amp;= \\frac{n!}{1! \\cdot (n-1)!} \\\\ &amp;= \\frac{n!}{1 \\cdot (n-1)!} \\\\ &amp;= \\frac{n!}{(n-1)!} \\\\ &amp;= \\frac{n \\cdot (n-1)!}{(n-1)!} \\\\ &amp;= n \\end{aligned}\\] Aufgabe 4 . \\[\\binom{n}{n-1}=n\\] Lösung anzeigen \\[\\begin{aligned} \\binom{n}{n-1} &amp;= \\frac{n!}{(n-1)! \\cdot (n-(n-1))!} \\\\ &amp;= \\frac{n!}{(n-1)! \\cdot (n-n+1)!} \\\\ &amp;= \\frac{n!}{(n-1)! \\cdot 1!} \\\\ &amp;= \\frac{n!}{(n-1)! \\cdot 1} \\\\ &amp;= \\frac{n!}{(n-1)!} \\\\ &amp;= \\frac{n \\cdot (n-1)!}{(n-1)!} \\\\ &amp;= n \\end{aligned}\\] ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/direkter-beweis/1-binomialkoeffizienten.html",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/direkter-beweis/1-binomialkoeffizienten.html"
+  },"1": {
+    "doc": "Übungen: Summenformeln",
+    "title": "Übungen: Summenformeln",
+    "content": "Beweisen Sie die folgenden Gleichungen für alle $n \\in \\mathbb{N} = \\lbrace 1, 2, 3, \\dots \\rbrace$ durch vollständige Induktion. Aufgabe 1 . \\[\\sum_{k=1}^n k = \\frac{n(n+1)}{2}\\] Lösung anzeigen Induktionsanfang (IA): . \\[\\sum_{k=1}^1 k = 1 = \\frac{1(1+1)}{2}\\] Induktionsvoraussetzung (IV): . \\[\\sum_{k=1}^n k = \\frac{n(n+1)}{2}\\] Induktionsbehauptung (IB): . \\[\\sum_{k=1}^{n+1} k = \\frac{(n+1)((n+1)+1)}{2} = \\frac{(n+1)(n+2)}{2}\\] Induktionsschritt (IS): . \\[\\begin{aligned} \\sum_{k=1}^{n+1} k &amp;= \\sum_{k=1}^n k + (n+1) \\\\ &amp;\\overset{\\text{IV}}{=} \\frac{n(n+1)}{2} + (n+1) \\\\ &amp;= \\frac{n(n+1) + 2(n+1)}{2} \\\\ &amp;= \\frac{(n+1)(n+2)}{2} \\\\ &amp;= \\frac{(n+1)((n+1)+1)}{2} \\end{aligned}\\] Aufgabe 2 . \\[\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}\\] Lösung anzeigen Induktionsanfang (IA): . \\[\\sum_{k=1}^1 k^2 = 1^2 = 1 = \\frac{1 \\cdot 2 \\cdot 3}{6} = \\frac{1(1+1)(2 \\cdot 1 + 1)}{6}\\] Induktionsvoraussetzung (IV): . \\[\\sum_{k=1}^n k^2 = \\frac{n(n+1)(2n+1)}{6}\\] Induktionsbehauptung (IB): . \\[\\sum_{k=1}^{n+1} k^2 = \\frac{(n+1)((n+1)+1)(2(n+1)+1)}{6} = \\frac{(n+1)(n+2)(2n+3)}{6}\\] Induktionsschritt (IS): . \\[\\begin{aligned} \\sum_{k=1}^{n+1} k^2 &amp;= \\sum_{k=1}^n k^2 + (n+1)^2 \\\\ &amp;\\overset{\\text{IV}}{=} \\frac{n(n+1)(2n+1)}{6} + (n+1)^2 \\\\ &amp;= \\frac{n(n+1)(2n+1) + 6(n+1)^2}{6} \\\\ &amp;= \\frac{n(n+1)(2n+1) + 6(n+1)(n+1)}{6} \\\\ &amp;= \\frac{(n+1)(n(2n+1) + 6(n+1))}{6} \\\\ &amp;= \\frac{(n+1)(2n^2+n+6n+6)}{6} \\\\ &amp;= \\frac{(n+1)(2n^2+2n+2n+3n+3+3)}{6} \\\\ &amp;= \\frac{(n+1)((2n+3)+(2n+3)+n(2n+3)}{6} \\\\ &amp;= \\frac{(n+1)((2n+3)(1+1+n))}{6} \\\\ &amp;= \\frac{(n+1)((2n+2+1)(1+1+n))}{6} \\\\ &amp;= \\frac{(n+1)(2(n+1)+1)(1+(1+n))}{6} \\end{aligned}\\] Aufgabe 3 . \\[\\sum_{k=1}^n (2k-1) = n^2\\] Lösung anzeigen Induktionsanfang (IA): . \\[\\sum_{k=1}^1 (2k-1) = 2 \\cdot 1 - 1 = 1 = 1^2\\] Induktionsvoraussetzung (IV): . \\[\\sum_{k=1}^n (2k-1) = n^2\\] Induktionsbehauptung (IB): . \\[\\sum_{k=1}^{n+1} (2k-1) = (n+1)^2\\] Induktionsschritt (IS): . \\[\\begin{aligned} \\sum_{k=1}^{n+1} (2k-1) &amp;= \\sum_{k=1}^n (2k-1) + (2(n+1)-1) \\\\ &amp;\\overset{\\text{IV}}{=} n^2 + 2(n+1)-1 \\\\ &amp;= n^2 + 2n + 2 -1 \\\\ &amp;= n^2 + 2n + 1 \\\\ &amp;= n^2 + n + n + 1 \\\\ &amp;= n(n+1) + (n+1) \\\\ &amp;= (n+1)(n+1) \\\\ &amp;= (n+1)^2 \\end{aligned}\\] Aufgabe 4 . \\[\\sum_{k=0}^n 2^k = 2^{n+1}-1 \\quad (n \\in \\mathbb{N} \\cup \\{0\\})\\] Lösung anzeigen Induktionsanfang (IA): . \\[\\sum_{k=0}^0 2^k = 2^0 = 1 = 2-1 = 2^1 - 1 = 2^{0+1}-1\\] Induktionsvoraussetzung (IV): . \\[\\sum_{k=0}^n 2^k = 2^{n+1}-1\\] Induktionsbehauptung (IB): . \\[\\sum_{k=0}^{n+1} 2^k = 2^{(n+1)+1}-1\\] Induktionsschritt (IS): . \\[\\begin{aligned} \\sum_{k=0}^{n+1} 2^k &amp;= \\sum_{k=0}^n 2^k + 2^{n+1} \\\\ &amp;\\overset{\\text{IV}}{=} 2^{n+1}-1 + 2^{n+1} \\\\ &amp;= 2 \\cdot 2^{n+1} - 1 \\\\ &amp;= 2^{n+1+1} - 1 \\\\ &amp;= 2^{(n+1)+1} - 1 \\end{aligned}\\] ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/1-summenformeln.html",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/1-summenformeln.html"
+  },"2": {
+    "doc": "Übungen: Produktformeln",
+    "title": "Übungen: Produktformeln",
+    "content": "Beweisen Sie die folgenden Gleichungen für alle $n \\in \\mathbb{N} = \\lbrace 1, 2, 3, \\dots \\rbrace$ durch vollständige Induktion. Aufgabe 1 . \\[\\prod_{k=1}^n 2^k = 2^{\\frac{n(n+1)}{2}}\\] Lösung anzeigen Induktionsanfang (IA): . \\[\\prod_{k=1}^1 2^k = 2 = 2^{\\frac{1(1+1)}{2}}\\] Induktionsvoraussetzung (IV): . \\[\\prod_{k=1}^n 2^k = 2^{\\frac{n(n+1)}{2}}\\] Induktionsbehauptung (IB): . \\[\\prod_{k=1}^{n+1} 2^k = 2^{\\frac{(n+1)((n+1)+1)}{2}} = 2^{\\frac{(n+1)(n+2)}{2}}\\] Induktionsschritt (IS): . \\[\\begin{aligned} \\prod_{k=1}^{n+1} 2^k &amp;= \\prod_{k=1}^n 2^k \\cdot 2^{n+1} \\\\ &amp;\\overset{\\text{IV}}{=} 2^{\\frac{n(n+1)}{2}} \\cdot 2^{n+1} \\\\ &amp;= 2^{\\frac{n(n+1)}{2}+(n+1)} \\\\ &amp;= 2^{\\frac{n(n+1)+2(n+1)}{2}} \\\\ &amp;= 2^{\\frac{(n+1)(n+2)}{2}} \\\\ &amp;= 2^{\\frac{(n+1)((n+1)+1)}{2}} \\end{aligned}\\] ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/2-produktformeln.html",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/2-produktformeln.html"
+  },"3": {
+    "doc": "Flüsse in Netzen",
+    "title": "Flüsse in Netzen",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/graphentheorie/fluesse-in-netzen.html",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/graphentheorie/fluesse-in-netzen.html"
+  },"4": {
+    "doc": "Technik",
+    "title": "Technik",
+    "content": "Skripts und Übungen zur Technik. ",
+    "url": "/mint/technik/",
+    
+    "relUrl": "/technik/"
+  },"5": {
+    "doc": "Integralrechnung",
+    "title": "Integralrechnung",
+    "content": " ",
+    "url": "/mint/mathematik/analysis/integralrechnung/",
+    
+    "relUrl": "/mathematik/analysis/integralrechnung/"
+  },"6": {
+    "doc": "Differentialrechnung",
+    "title": "Differentialrechnung",
+    "content": " ",
+    "url": "/mint/mathematik/analysis/differentialrechnung/",
+    
+    "relUrl": "/mathematik/analysis/differentialrechnung/"
+  },"7": {
+    "doc": "Analysis",
+    "title": "Analysis",
+    "content": " ",
+    "url": "/mint/mathematik/analysis/",
+    
+    "relUrl": "/mathematik/analysis/"
+  },"8": {
+    "doc": "Graphentheorie",
+    "title": "Graphentheorie",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/graphentheorie/",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/graphentheorie/"
+  },"9": {
+    "doc": "Diskrete Mathematik",
+    "title": "Diskrete Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/diskrete-mathematik/",
+    
+    "relUrl": "/mathematik/diskrete-mathematik/"
+  },"10": {
+    "doc": "Statistik",
+    "title": "Statistik",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/statistik/",
+    
+    "relUrl": "/mathematik/stochastik/statistik/"
+  },"11": {
+    "doc": "Markov-Prozesse",
+    "title": "Markov-Prozesse",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/"
+  },"12": {
+    "doc": "Stochastische Prozesse",
+    "title": "Stochastische Prozesse",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/"
+  },"13": {
+    "doc": "Wahrscheinlichkeitstheorie",
+    "title": "Wahrscheinlichkeitstheorie",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/"
+  },"14": {
+    "doc": "Stochastik",
+    "title": "Stochastik",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/",
+    
+    "relUrl": "/mathematik/stochastik/"
+  },"15": {
+    "doc": "Lineare Optimierung",
+    "title": "Lineare Optimierung",
+    "content": " ",
+    "url": "/mint/mathematik/optimierung/lineare-optimierung/",
+    
+    "relUrl": "/mathematik/optimierung/lineare-optimierung/"
+  },"16": {
+    "doc": "Optimierung",
+    "title": "Optimierung",
+    "content": " ",
+    "url": "/mint/mathematik/optimierung/",
+    
+    "relUrl": "/mathematik/optimierung/"
+  },"17": {
+    "doc": "Numerische Integration",
+    "title": "Numerische Integration",
+    "content": " ",
+    "url": "/mint/mathematik/numerische-mathematik/numerische-integration/",
+    
+    "relUrl": "/mathematik/numerische-mathematik/numerische-integration/"
+  },"18": {
+    "doc": "Numerische Mathematik",
+    "title": "Numerische Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/numerische-mathematik/",
+    
+    "relUrl": "/mathematik/numerische-mathematik/"
+  },"19": {
+    "doc": "Halbgruppe",
+    "title": "Halbgruppe",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/halbgruppe/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/halbgruppe/"
+  },"20": {
+    "doc": "Gruppe",
+    "title": "Gruppe",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/gruppe/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/gruppe/"
+  },"21": {
+    "doc": "Monoid",
+    "title": "Monoid",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/monoid/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/monoid/"
+  },"22": {
+    "doc": "Vektorraum",
+    "title": "Vektorraum",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/vektorraum/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/vektorraum/"
+  },"23": {
+    "doc": "Magma",
+    "title": "Magma",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/magma/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/magma/"
+  },"24": {
+    "doc": "Körper",
+    "title": "Körper",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/koerper/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/koerper/"
+  },"25": {
+    "doc": "Ring",
+    "title": "Ring",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/ring/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/ring/"
+  },"26": {
+    "doc": "Algebraische Strukturen",
+    "title": "Algebraische Strukturen",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/algebraische-strukturen/",
+    
+    "relUrl": "/mathematik/algebra/algebraische-strukturen/"
+  },"27": {
+    "doc": "Lineare Algebra",
+    "title": "Lineare Algebra",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/lineare-algebra/",
+    
+    "relUrl": "/mathematik/algebra/lineare-algebra/"
+  },"28": {
+    "doc": "Algebra",
+    "title": "Algebra",
+    "content": " ",
+    "url": "/mint/mathematik/algebra/",
+    
+    "relUrl": "/mathematik/algebra/"
+  },"29": {
+    "doc": "Direkter Beweis",
+    "title": "Direkter Beweis",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/direkter-beweis/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/direkter-beweis/"
+  },"30": {
+    "doc": "Vollständige Induktion",
+    "title": "Vollständige Induktion",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/vollstaendige-induktion/"
+  },"31": {
+    "doc": "Beweismethoden",
+    "title": "Beweismethoden",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/beweismethoden/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/beweismethoden/"
+  },"32": {
+    "doc": "Mengenlehre",
+    "title": "Mengenlehre",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/mengenlehre/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/mengenlehre/"
+  },"33": {
+    "doc": "Abbildungen",
+    "title": "Abbildungen",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/abbildungen/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/abbildungen/"
+  },"34": {
+    "doc": "Mathematische Logik",
+    "title": "Mathematische Logik",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/mathematische-logik/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/mathematische-logik/"
+  },"35": {
+    "doc": "Relationen",
+    "title": "Relationen",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/relationen/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/relationen/"
+  },"36": {
+    "doc": "Grundlagen der Mathematik",
+    "title": "Grundlagen der Mathematik",
+    "content": " ",
+    "url": "/mint/mathematik/grundlagen-der-mathematik/",
+    
+    "relUrl": "/mathematik/grundlagen-der-mathematik/"
+  },"37": {
+    "doc": "Mathematik",
+    "title": "Mathematik",
+    "content": "Skripts und Übungen zur Mathematik. ",
+    "url": "/mint/mathematik/",
+    
+    "relUrl": "/mathematik/"
+  },"38": {
+    "doc": "Naturwissenschaften",
+    "title": "Naturwissenschaften",
+    "content": "Skripts und Übungen zu den Naturwissenschaften. ",
+    "url": "/mint/naturwissenschaften/",
+    
+    "relUrl": "/naturwissenschaften/"
+  },"39": {
+    "doc": "Angewandte Informatik",
+    "title": "Angewandte Informatik",
+    "content": "Skripts und Übungen zur Angewandten Informatik. ",
+    "url": "/mint/informatik/angewandte-informatik/",
+    
+    "relUrl": "/informatik/angewandte-informatik/"
+  },"40": {
+    "doc": "Praktische Informatik",
+    "title": "Praktische Informatik",
+    "content": "Skripts und Übungen zur Praktischen Informatik. ",
+    "url": "/mint/informatik/praktische-informatik/",
+    
+    "relUrl": "/informatik/praktische-informatik/"
+  },"41": {
+    "doc": "Technische Informatik",
+    "title": "Technische Informatik",
+    "content": "Skripts und Übungen zur Technischen Informatik. ",
+    "url": "/mint/informatik/technische-informatik/",
+    
+    "relUrl": "/informatik/technische-informatik/"
+  },"42": {
+    "doc": "Theoretische Informatik",
+    "title": "Theoretische Informatik",
+    "content": "Skripts und Übungen zur Theoretischen Informatik. ",
+    "url": "/mint/informatik/theoretische-informatik/",
+    
+    "relUrl": "/informatik/theoretische-informatik/"
+  },"43": {
+    "doc": "Informatik",
+    "title": "Informatik",
+    "content": "Skripts und Übungen zur Informatik. ",
+    "url": "/mint/informatik/",
+    
+    "relUrl": "/informatik/"
+  },"44": {
+    "doc": "Start",
+    "title": "MINT",
+    "content": "Willkommen! Wenn du das siehst, funktioniert die Pipeline. Formel: $E = mc^2$ . def hello(): print(\"Hello World!\") . ",
+    "url": "/mint/#mint",
+    
+    "relUrl": "/#mint"
+  },"45": {
+    "doc": "Start",
+    "title": "Start",
+    "content": " ",
+    "url": "/mint/",
+    
+    "relUrl": "/"
+  },"46": {
+    "doc": "Markov-Ketten",
+    "title": "Markov-Ketten",
+    "content": " ",
+    "url": "/mint/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/markov-ketten.html",
+    
+    "relUrl": "/mathematik/stochastik/wahrscheinlichkeitstheorie/stochastische-prozesse/markov-prozesse/markov-ketten.html"
+  }
+}
